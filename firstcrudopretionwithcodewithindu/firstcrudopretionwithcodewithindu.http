@@ -1,0 +1,6 @@
+@firstcrudopretionwithcodewithindu_HostAddress = http://localhost:5149
+
+GET {{firstcrudopretionwithcodewithindu_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
